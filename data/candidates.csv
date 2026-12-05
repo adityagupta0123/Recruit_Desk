@@ -1,0 +1,8 @@
+name,email,phone,job,client,stage,current_ctc,expected_ctc,notice
+Riya Mehta,riya.mehta@gmail.com,98100 11223,Python Developer,Acme,interview done,8 LPA,11.5 LPA,30 days
+Amit Verma,AMIT.V@outlook.com,+91-9876543210,python dev,Acme,Selected,700000,9.5L,immediate
+riya mehta,riya.mehta@gmail.com,,Python Developer,Acme,Screened,8,11,1 month
+Simran Kaur,simran.k@yahoo.com,9988776655,Frontend Engineer,Globex,applied,12 LPA,,60
+Isha Kapoor,isha@,9811122233,Frontend Engineer,Globex,JOINED,10.2,13,15 days
+Rahul S.,rahul.s@gmail.com,98-111-22-333,Data Analyst,Initech,on hold,5 LPA,7 LPA,2 months
+Neha Gupta,neha.gupta@gmail.com,9876501234,Data Analyst,Initech,rejected,6,8.5,serving notice (ends 15 Jan)
